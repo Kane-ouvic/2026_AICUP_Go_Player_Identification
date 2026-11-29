@@ -57,10 +57,6 @@ Private leaderboard：0.8915750 / Rank 16（Public leaderboard：0.8936906 / Ran
 │   ├── final_system.json         # 最終預測腳本的輸入設定（含合併權重）
 │   ├── members.json              # 94 個模型的訓練設定與融合權重
 │   └── recipes/p4_old_pools.json # 原題組使用的 5 個模型
-├── docs/
-│   ├── PIPELINE.md               # 各模組的輸入／輸出與中間檔格式
-│   ├── EXTERNAL_DATA.md          # 外部棋譜來源、授權條款與處理方式
-│   └── VERIFICATION.md           # 重現性檢查的範圍與結果
 ├── images/                       # 架構圖與實驗結果圖
 ├── slurm/                        # Slurm 範例腳本
 └── src/
