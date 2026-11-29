@@ -1,0 +1,71 @@
+{
+ "_comment": "Inputs of src/pipeline/run_final.py. Relative paths are taken under GO_WORK.",
+ "members": "configs/members.json",
+ "harness": {
+  "pools": "harness/build/pools.json",
+  "embeddings": [
+   "harness/embeddings/ordinary/*.npz",
+   "harness/embeddings/kg/*.npz",
+   "harness/embeddings/kx/*.npz"
+  ]
+ },
+ "real": {
+  "sets": "harness/build/real_sets.json",
+  "embeddings_dir": "real/merged",
+  "rank_target": "rank_features/real/hsl_real_m1.npz",
+  "rank_opp_dir": "rank_features/real/opp"
+ },
+ "levers": {
+  "r1_head": "levers/levers.json",
+  "r1b_head": "levers/r1b_head.json",
+  "verifier_models": [
+   "levers/r6_model.txt"
+  ],
+  "lambda": {
+   "1": [
+    0.3,
+    0.2
+   ],
+   "2": [
+    0.1,
+    0.5
+   ],
+   "3": [
+    0,
+    0.3
+   ],
+   "5": [
+    0,
+    0.3
+   ]
+  }
+ },
+ "old_pools": {
+  "embeddings_dir": "real/old_pools",
+  "members": [
+   [
+    "E3b",
+    "sym0"
+   ],
+   [
+    "E4b",
+    "tta"
+   ],
+   [
+    "E5b",
+    "sym0"
+   ],
+   [
+    "E6b",
+    "tta"
+   ],
+   [
+    "E7b",
+    "tta"
+   ]
+  ]
+ },
+ "tests_dir": "data/tests",
+ "sample": "sample_submission_player_v2.csv",
+ "out": "final/run1"
+}

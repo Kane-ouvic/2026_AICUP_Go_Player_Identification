@@ -1,0 +1,23 @@
+{
+ "_comment": "Locations used by the scripts. Relative entries are taken under GO_WORK (default <repository>/work). See docs/PIPELINE.md.",
+ "train_csv": "data/training",
+ "train_csv_v11": "data/training-v1.1",
+ "tests_all": "data/tests",
+ "tests_new": "data/tests_new",
+ "index_db": "index/game-index.sqlite",
+ "store": "store",
+ "ext_consolidated": "external/consolidated",
+ "ext_store": "external/ext-store",
+ "katago_python": "third_party/KataGo-v1.15.0/python",
+ "humansl_ckpt": "third_party/b18c384nbt-humanv0.ckpt",
+ "harness_pools": "harness/build/pools.json",
+ "harness_xeval": "harness/xeval",
+ "real_ref": "real/ordinary",
+ "rank_work": "rank_features",
+ "rank_groups": "rank_features/groups",
+ "t2_store": "rank_features/task2/store",
+ "t2_fit_npz": "rank_features/task2/fit-oof.private.npz",
+ "t2_fit_map": "rank_features/task2/fit-map.private.json.gz",
+ "t2_val_script": "rank_features/task2/train_excluded.py",
+ "t2_tests": "rank_features/task2/tests"
+}

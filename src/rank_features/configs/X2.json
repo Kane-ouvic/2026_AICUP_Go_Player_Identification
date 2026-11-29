@@ -1,0 +1,19 @@
+{
+  "name": "X2",
+  "seed": 20261108,
+  "which": "model",
+  "lr": 1e-4,
+  "warmup_frac": 0.02,
+  "lr_floor_frac": 0.1,
+  "epochs": 2,
+  "eval_every_epochs": 0.5,
+  "batch_per_gpu": 128,
+  "w_opp": 0.5,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0,
+  "symmetry": true,
+  "log_every": 200,
+  "allowed_npz": "data/xfit_allowed.npz",
+  "allowed_key": "allowed_M2",
+  "note": "F2 recipe (global batch 1024 = 8 GPU x 128), rows of K2 players only, duplicate-guarded; last checkpoint is used"
+}

@@ -1,0 +1,11 @@
+# data, checkpoints, embeddings and every other artefact live outside version control
+work/
+configs/paths.json
+__pycache__/
+*.pyc
+*.pt
+*.npz
+*.sqlite
+*.csv
+!configs/**/*.csv
+.venv*/

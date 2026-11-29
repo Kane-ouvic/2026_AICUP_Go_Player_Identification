@@ -1,0 +1,12 @@
+# Python 3.11. Install PyTorch first with the wheel that matches your CUDA version, e.g.
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+numpy==2.2.6
+scipy==1.15.3
+sgfmill==1.1.1          # SGF parsing / board replay
+lightgbm==4.7.0         # pair verifier
+threadpoolctl==3.8.0    # single-threaded BLAS inside the PLDA scoring (bit-exact results)
+packaging               # version check inside KataGo's model_pytorch.py
+# only for consolidating the external game archives (src/data/external/sgfcons.py)
+py7zr==1.1.4
+libarchive-c==5.3

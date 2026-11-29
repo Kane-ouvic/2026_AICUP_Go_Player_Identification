@@ -1,0 +1,58 @@
+{
+ "name": "old-pools-5-model-gaussian",
+ "mode": "recipe",
+ "models": [
+  {
+   "name": "E3b",
+   "run_dir": "runs/e3",
+   "checkpoint": "best_model.pt",
+   "sha256": "40c9a6b1e8d8187c7fa41ab5f2d77f2d9f0c2959e1632289296f39f9f1d35c9a",
+   "embedding": "sym0"
+  },
+  {
+   "name": "E4b",
+   "run_dir": "runs/e4",
+   "checkpoint": "best_model.pt",
+   "sha256": "59687d3e99bbd3081d638726c9d0287cf550d8c010b250eadf918acefc10f7ed",
+   "embedding": "tta"
+  },
+  {
+   "name": "E5b",
+   "run_dir": "runs/e5",
+   "checkpoint": "best_model.pt",
+   "sha256": "1dfe825a8795428adde8d698463a550a6c418e77c047114571f8f6150df0666a",
+   "embedding": "sym0"
+  },
+  {
+   "name": "E6b",
+   "run_dir": "runs/e6",
+   "checkpoint": "best_model.pt",
+   "sha256": "46d85084c85c93247bd28acd0c24d1b303c917c1b3e2ac172e8f5e3c3d48ca52",
+   "embedding": "tta"
+  },
+  {
+   "name": "E7b",
+   "run_dir": "runs/e7",
+   "checkpoint": "best_model.pt",
+   "sha256": "13f14b029eb477fb4d2c1b98ed6001ad8eb4fab3e8aebd981d86994e8754755e",
+   "embedding": "tta"
+  }
+ ],
+ "syms": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "embedding": "per_model",
+ "aggregation": "mean",
+ "rule": "gaussian",
+ "max_moves": 256,
+ "batch_games": 64,
+ "chunk_games": 128,
+ "batch_order": "length"
+}
